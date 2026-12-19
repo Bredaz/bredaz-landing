@@ -1,4 +1,4 @@
-const CACHE_NAME = 'encryptia-offline-v3';
+const CACHE_NAME = 'encryptia-offline-v4';
 
 // Inicialización e instalación de la caché
 self.addEventListener('install', (event) => {
